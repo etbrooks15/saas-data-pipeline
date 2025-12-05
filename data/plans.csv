@@ -1,0 +1,5 @@
+plan_id,plan_name,monthly_price,max_users,billing_cycle
+1,Basic,19,3,monthly
+2,Pro,49,10,monthly
+3,Business,129,50,monthly
+4,Enterprise,399,500,annual
